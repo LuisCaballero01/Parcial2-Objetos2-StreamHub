@@ -5,6 +5,7 @@ import java.util.List;
 
 import ar.edu.unahur.obj2.parcial2.catalogos.pistas.Cancion;
 import ar.edu.unahur.obj2.parcial2.catalogos.pistas.Pista;
+import ar.edu.unahur.obj2.parcial2.excepciones.ArtistaIncompatibleException;
 
 public class Album implements IElementoCatalogo{
     private final Integer id;
@@ -12,11 +13,10 @@ public class Album implements IElementoCatalogo{
     private final String artista;
     private List<Cancion> canciones = new ArrayList<Cancion>();
 
-    public Album(Integer id, String titulo, String artista, List<Cancion> canciones){
+    public Album(Integer id, String titulo, String artista){
         this.id = id;
         this.titulo = titulo;
         this.artista = artista;
-        this.canciones = canciones;
     }
 
 // Propio
@@ -24,6 +24,14 @@ public class Album implements IElementoCatalogo{
         return this.artista;
     }
 
+    public void agregarCancion(Cancion unaCancion){
+        if (!unaCancion.getArtista().equals(this.artista)){
+            throw new ArtistaIncompatibleException();
+        }
+        canciones.add(unaCancion);
+    }
+
+// Implementación
     @Override
     public String getTitulo(){
         return this.titulo;
