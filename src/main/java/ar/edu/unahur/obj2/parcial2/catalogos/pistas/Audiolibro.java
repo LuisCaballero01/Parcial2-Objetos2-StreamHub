@@ -31,7 +31,7 @@ public class Audiolibro extends Pista implements IElementoCatalogo{
     }
 
     @Override
-    public Integer cantidadPistas() {
+    public Integer getCantidadPistas() {
         return 1;
     }
 

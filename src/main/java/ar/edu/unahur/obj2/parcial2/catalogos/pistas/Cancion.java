@@ -52,7 +52,7 @@ public class Cancion extends Pista implements IElementoCatalogo{
     }
 
     @Override
-    public Integer cantidadPistas() {
+    public Integer getCantidadPistas() {
         return 1;
     }
 

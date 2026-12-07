@@ -53,7 +53,7 @@ public class Album implements IElementoCatalogo{
     }
 
     @Override
-    public Integer cantidadPistas(){
+    public Integer getCantidadPistas(){
         return canciones.size();
     }
 }

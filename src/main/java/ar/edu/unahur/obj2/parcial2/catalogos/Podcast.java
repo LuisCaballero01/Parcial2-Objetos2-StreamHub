@@ -45,7 +45,7 @@ public class Podcast implements IElementoCatalogo{
     }
 
     @Override
-    public Integer cantidadPistas() {
+    public Integer getCantidadPistas() {
         return episodios.size();
     }
 

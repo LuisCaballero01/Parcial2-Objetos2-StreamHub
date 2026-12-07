@@ -9,5 +9,5 @@ public interface IElementoCatalogo{
     Integer getId();
     Integer getDuracionTotalSegundos();
     List<Pista> getPistas();
-    Integer cantidadPistas();
+    Integer getCantidadPistas();
 }
